@@ -8,6 +8,9 @@ while True:
     last = input('Please give me a last name: ')
     if last == 'q':
         break
+    middle = input('Please give me a middle name if you have one.\nPress enter if you do not have one. ')
+    if middle == 'q':
+        break
 
-    formatted_name = get_formatted_name(first, last)
+    formatted_name = get_formatted_name(first, middle, last)
     print(f'\nNeatly Formatted Name: {formatted_name}')
