@@ -1,7 +1,9 @@
-def get_formatted_name(first, last):
+def get_formatted_name(first, last, middle=''):
     """Generates a neatly formatted full name."""
-    full_name = f'{first} {last}'
-    return full_name.title()
-
-print(get_formatted_name('Nathan', 'Brooks'))
+    if middle:
+        full_name = f'{first} {middle} {last}'
+        return full_name.title()
+    else:
+        full_name = f'{first} {last}'
+        return full_name.title()
 
